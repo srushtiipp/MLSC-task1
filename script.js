@@ -1,20 +1,30 @@
 // ======== THEME TOGGLE ========
+// ======== THEME TOGGLE WITH ICON SWITCH ========
 const toggleBtn = document.getElementById("theme-toggle");
+
+// Function to set theme and icon
+function setTheme(theme) {
+  if (theme === "dark") {
+    document.documentElement.setAttribute("data-theme", "dark");
+    toggleBtn.textContent = "☀️";
+    localStorage.setItem("theme", "dark");
+  } else {
+    document.documentElement.removeAttribute("data-theme");
+    toggleBtn.textContent = "🌙";
+    localStorage.setItem("theme", "light");
+  }
+}
+
+// Check saved theme on page load
+const savedTheme = localStorage.getItem("theme");
+setTheme(savedTheme === "dark" ? "dark" : "light");
+
+// Add toggle event
 toggleBtn.addEventListener("click", () => {
   const currentTheme = document.documentElement.getAttribute("data-theme");
-  if (currentTheme === "dark") {
-    document.documentElement.removeAttribute("data-theme");
-    localStorage.setItem("theme", "light");
-  } else {
-    document.documentElement.setAttribute("data-theme", "dark");
-    localStorage.setItem("theme", "dark");
-  }
+  setTheme(currentTheme === "dark" ? "light" : "dark");
 });
 
-// Load saved theme
-if (localStorage.getItem("theme") === "dark") {
-  document.documentElement.setAttribute("data-theme", "dark");
-}
 
 // ======== SLIDER ========
 let currentSlide = 0;
