@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amazon-Style Landing</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- HEADER 1 -->
+  <header class="top-header">
+    <div class="logo">Amazon<span>.in</span></div>
+
+    <div class="search-bar">
+      <select>
+        <option>All</option>
+        <option>Mobiles</option>
+        <option>Electronics</option>
+      </select>
+      <input type="text" placeholder="Search Amazon.in" />
+      <button class="search-btn">🔍</button>
+    </div>
+
+    <div class="header-actions">
+      <button id="theme-toggle" aria-label="Toggle Theme">🌙</button>
+      <button id="login-btn">Login</button>
+      <div class="cart">
+        🛒<span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- HEADER 2 -->
+  <nav class="sub-header">
+    <ul>
+      <li>☰ All</li>
+      <li>Fresh</li>
+      <li>MX Player</li>
+      <li>Sell</li>
+      <li>Bestsellers</li>
+      <li>Today's Deals</li>
+      <li>Mobiles</li>
+      <li>Electronics</li>
+      <li>Prime</li>
+      <li>Home & Kitchen</li>
+      <li>Fashion</li>
+      <li>Books</li>
+    </ul>
+  </nav>
+
+  <!-- SLIDER -->
+  <section class="slider">
+    <button class="arrow left">‹</button>
+    <div class="slides">
+      <div class="slide active">
+        <img src="https://m.media-amazon.com/images/I/71Zf9uUp+GL._SX3000_.jpg" alt="Gun Massager" />
+        <div class="caption">
+          <h2>Starting ₹799</h2>
+          <p>Gun massager</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="https://m.media-amazon.com/images/I/61lwJy4B8PL._SX3000_.jpg" alt="Headphones" />
+        <div class="caption">
+          <h2>Starting ₹149</h2>
+          <p>Headphones</p>
+        </div>
+      </div>
+      <div class="slide">
+        <img src="https://m.media-amazon.com/images/I/61DUO0NqyyL._SX3000_.jpg" alt="Home appliances" />
+        <div class="caption">
+          <h2>Appliances for your home</h2>
+          <p>Up to 55% off</p>
+        </div>
+      </div>
+    </div>
+    <button class="arrow right">›</button>
+  </section>
+
+  <!-- PRODUCT CARDS -->
+  <section class="cards">
+    <div class="card">
+      <h3>Revamp your home in style</h3>
+      <img src="https://m.media-amazon.com/images/I/61+UcbkG6tL._AC_UL480_FMwebp_QL65_.jpg" alt="Home" />
+    </div>
+    <div class="card">
+      <h3>Appliances for your home | Up to 55% off</h3>
+      <img src="https://m.media-amazon.com/images/I/71wV-MrAEOL._AC_UL480_FMwebp_QL65_.jpg" alt="Appliances" />
+    </div>
+    <div class="card">
+      <h3>Starting ₹149 | Headphones</h3>
+      <img src="https://m.media-amazon.com/images/I/61CGHv6kmWL._AC_UL480_FMwebp_QL65_.jpg" alt="Headphones" />
+    </div>
+    <div class="card">
+      <h3>Under ₹499 | Home improvement essentials</h3>
+      <img src="https://m.media-amazon.com/images/I/71R2y6nZVHL._AC_UL480_FMwebp_QL65_.jpg" alt="Home tools" />
+    </div>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
